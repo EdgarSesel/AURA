@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment — never commit real secrets
+.env
+.env.local
+.env.production
+.env.*
+!.env.example
+
+# Database & local data
+*.db
+*.db-shm
+*.db-wal
+data/
+
+# Project planning & internal docs (not relevant to end users)
+CLAUDE.md
+PLAN.md
+architecture.txt
+metadata.json
+
+# Local IDE & editor dirs
+.vscode/settings.json
+.idea/
+
+# TypeScript cache
+*.tsbuildinfo
